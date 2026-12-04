@@ -23,7 +23,7 @@
  * CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
  * IN THE SOFTWARE.
  */
-import { defineComponent, h, inject, Ref, ref, watch } from 'vue';
+import { defineComponent, h, inject, Ref, ref, VNode, watch } from 'vue';
 
 import CollapseTransition from '@bkui-vue/collapse-transition';
 import { usePrefix } from '@bkui-vue/config-provider';
@@ -109,7 +109,7 @@ export default defineComponent({
       );
     }
 
-    function renderHeader(icon: any) {
+    function renderHeader(icon: VNode) {
       if (slots.header) {
         if (typeof slots.header === 'function') {
           return slots.header(h);
@@ -153,14 +153,16 @@ export default defineComponent({
           this.isActive ? `${this.resolveClassName('collapse-item-active')}` : ''
         }`}
       >
-        <div onClick={() => this.clickItem()}>
-          {this.renderHeader(
-            <this.collapseIcon
-              class={`${this.resolveClassName('collapse-icon')} ${(this.isActive && 'rotate-icon') || ''}`}
-            />,
-          )}
+        <div class={this.resolveClassName('collapse-item-body')}>
+          <div onClick={() => this.clickItem()}>
+            {this.renderHeader(
+              <this.collapseIcon
+                class={`${this.resolveClassName('collapse-icon')} ${(this.isActive && 'rotate-icon') || ''}`}
+              />,
+            )}
+          </div>
+          <CollapseTransition>{this.renderPanel()}</CollapseTransition>
         </div>
-        <CollapseTransition>{this.renderPanel()}</CollapseTransition>
       </div>
     );
   },

@@ -84,7 +84,7 @@ describe('Tag.tsx', () => {
   it('radius', async () => {
     const wrapper = await mount(Tag);
 
-    expect(wrapper.attributes('style')).toContain('border-radius: 2px;');
+    expect(wrapper.attributes('style')).toContain('border-radius: var(--bk-radius-tag, 2px);');
   });
   it('ext-cls', async () => {
     const wrapper = await mount({

@@ -62,7 +62,7 @@
           width: 100%;
           &-right {
             .@{bk-prefix}-tab-header--has-num-square {
-              border-radius: 2px;
+              border-radius: @bk-radius-m;
             }
           }
         }
@@ -89,7 +89,7 @@
     }
 
     .@{bk-prefix}-tab--card-tab & {
-      border-radius: 4px 4px 0;
+      border-radius: @bk-radius-expanded @bk-radius-expanded 0 0;
       .@{bk-prefix}-tab-header-item {
         .@{bk-prefix}-tab-header--has-num {
           &-right {
@@ -260,7 +260,7 @@
         margin-right: 8px;
         line-height: 40px;
         background: #eaebf0;
-        border-radius: 4px 4px 0 0;
+        border-radius: @bk-radius-expanded @bk-radius-expanded 0 0;
       }
 
       .@{bk-prefix}-tab-header-operation & {
@@ -290,7 +290,7 @@
             text-align: center;
           }
           .@{bk-prefix}-tab-header--has-num-square {
-            border-radius: 2px;
+            border-radius: @bk-radius-m;
           }
           .@{bk-prefix}-tab-header--has-num-elliptic {
             border-radius: 18px;
@@ -323,7 +323,7 @@
       }
 
       .@{bk-prefix}-tab--card-tab & {
-        border-radius: 4px 4px 0 0;
+        border-radius: @bk-radius-expanded @bk-radius-expanded 0 0;
 
         &:after, &:before, & + .@{bk-prefix}-tab-header-item:before {
           /* stylelint-disable-next-line declaration-no-important */
@@ -398,7 +398,7 @@
 
     .@{bk-prefix}-tab--card-grid & {
       background: #fff;
-      border-radius: 0 4px 4px 4px;
+      border-radius: 0 @bk-radius-expanded @bk-radius-expanded @bk-radius-expanded;
       box-shadow: 0 2px 4px 0 #1919290d;
     }
   }

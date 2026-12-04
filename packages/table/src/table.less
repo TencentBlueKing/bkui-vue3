@@ -78,7 +78,7 @@
 
         background: @bk-table-color-head-bg;
         border-left: 1px solid @bk-table-color-border;
-        border-radius: 0 2px 0 0;
+        border-radius: 0 @bk-radius-s 0 0;
         justify-content: center;
         align-items: center;
       }
@@ -541,9 +541,13 @@
   }
 
   &.bordered-outer {
+    .table-head-settings {
+      border-radius: 0 @bk-radius-container 0 0;
+    }
+
     .bk-table-body-wrapper {
       border: 1px solid @bk-table-color-border;
-      border-radius: 2px;
+      border-radius: @bk-radius-container;
       box-sizing: border-box;
     }
 
@@ -551,13 +555,13 @@
       border-left: 1px solid @bk-table-color-border;
       border-right: 1px solid @bk-table-color-border;
       border-bottom: 1px solid @bk-table-color-border;
-      border-radius: 0 0 2px 2px;
+      border-radius: 0 0 @bk-radius-container @bk-radius-container;
       box-sizing: border-box;
     }
 
     .bk-table-body-wrapper:has(~ .@{bk-prefix}-table-footer:not(.is-hidden)) {
       border-bottom: none;
-      border-radius: 2px 2px 0 0;
+      border-radius: @bk-radius-container @bk-radius-container 0 0;
     }
   }
 

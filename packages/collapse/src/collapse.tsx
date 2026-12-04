@@ -83,6 +83,7 @@ export default defineComponent({
     const { resolveClassName } = usePrefix();
 
     let className = resolveClassName('collapse-wrapper');
+    const bodyClassName = resolveClassName('collapse-body');
     // 线条样式
     if (props.hasHeaderBorder) {
       className += ` ${resolveClassName('collapse-header-border')}`;
@@ -116,7 +117,7 @@ export default defineComponent({
           {
             class: className,
           },
-          [renderSlot(slots, 'default', { props: { isList: true } })],
+          [createVNode('div', { class: bodyClassName }, [renderSlot(slots, 'default', { props: { isList: true } })])],
         );
     }
     // 统一格式化传入数据格式为标准渲染格式
@@ -160,6 +161,10 @@ export default defineComponent({
           </CollapsePanel>
         );
       });
-    return () => <div class={className}>{renderItems()}</div>;
+    return () => (
+      <div class={className}>
+        <div class={bodyClassName}>{renderItems()}</div>
+      </div>
+    );
   },
 });

@@ -10,9 +10,17 @@
       right: 0;
       bottom: 0;
       left: 0;
-      border-radius: 0;
+      border-radius: @bk-radius-none;
       transform: translate(0, 0);
     }
+
+    .@{bk-prefix}-modal-body {
+      border-radius: @bk-radius-none;
+    }
+  }
+
+  .@{bk-prefix}-modal-body {
+    border-radius: @bk-radius-container;
   }
 
   .@{bk-prefix}-modal-wrapper {

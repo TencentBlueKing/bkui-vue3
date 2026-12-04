@@ -94,8 +94,8 @@ export default defineComponent({
       const tableMonth = props.tableDate.getMonth();
       const today = clearHours(new Date());
 
-      const selectedDays = (dates.value as any[]).filter(Boolean).map(clearHours);
-      const [minDay, maxDay] = (dates.value as any[]).map(clearHours);
+      const selectedDays = (dates.value as Date[]).filter(Boolean).map(clearHours);
+      const [minDay, maxDay] = (dates.value as Date[]).map(clearHours);
       const rangeStart = props.rangeState.from && clearHours(props.rangeState.from);
       const rangeEnd = props.rangeState.to && clearHours(props.rangeState.to);
 
@@ -150,6 +150,8 @@ export default defineComponent({
       resolveClassName('date-picker-cells-cell'),
       {
         [resolveClassName('date-picker-cells-cell-selected')]: cell.selected || cell.start || cell.end,
+        [resolveClassName('date-picker-cells-cell-start')]: cell.start,
+        [resolveClassName('date-picker-cells-cell-end')]: cell.end,
         [resolveClassName('date-picker-cells-cell-disabled')]: cell.disabled,
         [resolveClassName('date-picker-cells-cell-today')]: cell.type === 'today',
         [resolveClassName('date-picker-cells-cell-prev-month')]: cell.type === 'prevMonth',
