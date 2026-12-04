@@ -1,11 +1,11 @@
 @import '@bkui-vue/styles/themes/themes.less';
 
 .@{bk-prefix}-collapse-wrapper {
-  border-radius: var(--bk-radius-container);
+  border-radius: @bk-radius-container;
 
   > .@{bk-prefix}-collapse-body {
     overflow: hidden;
-    border-radius: var(--bk-radius-container);
+    border-radius: @bk-radius-container;
   }
 }
 
@@ -112,12 +112,12 @@
 
   .@{bk-prefix}-collapse-item {
     margin-bottom: 10px;
-    border-radius: var(--bk-radius-container);
+    border-radius: @bk-radius-container;
     box-shadow: 0 0 8px 0px #ccc;
 
     .@{bk-prefix}-collapse-item-body {
       overflow: hidden;
-      border-radius: var(--bk-radius-container);
+      border-radius: @bk-radius-container;
     }
 
     &:last-child {
@@ -154,7 +154,7 @@
 
     .@{bk-prefix}-collapse-header {
       background: #F0F1F5;
-      border-radius: var(--bk-radius-container);
+      border-radius: @bk-radius-container;
     }
 
     &:last-child {

@@ -32,11 +32,11 @@
     color: @bk-default-color;
     cursor: pointer;
     border: 1px solid @bk-light-gray-color;
-    border-radius: var(--bk-radius-control);
+    border-radius: @bk-radius-control;
     outline: none;
 
     &.only-bottom-border {
-      border-radius: var(--bk-radius-s);
+      border-radius: @bk-radius-s;
       border-color: transparent transparent @bk-light-gray-color transparent;
 
       &:focus {
@@ -135,7 +135,7 @@
   overflow: auto;
   background-color: @bk-date-picker-color-dropdown-bg;
   border: 1px solid @bk-disabled-color;
-  border-radius: var(--bk-radius-container);
+  border-radius: @bk-radius-container;
   box-shadow: 0 3px 10px rgba(0, 0, 0, .1);
 }
 

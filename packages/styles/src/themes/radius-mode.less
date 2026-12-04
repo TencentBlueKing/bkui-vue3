@@ -27,25 +27,26 @@
 @import './themes.less';
 
 // Radius mode is separate from color. Default scene tokens stay on s.
-// compileTheme already publishes these as :root CSS variables in the variable build.
-// This file keeps the same variables available, and adds the opt-in new mode.
+// Use pixel literals here: in the variable build, compileTheme rewrites
+// @bk-radius-s/@bk-radius-m to var(--bk-radius-*), so writing those Less
+// aliases back into :root would create circular custom properties.
 :root {
-  --bk-radius-s: @bk-radius-s;
-  --bk-radius-m: @bk-radius-m;
-  --bk-radius-control: @bk-radius-s;
-  --bk-radius-container: @bk-radius-s;
-  --bk-radius-tag: @bk-radius-s;
-  --bk-radius-capsule: @bk-radius-s;
-  --bk-radius-checkbox: @bk-radius-s;
-  --bk-radius-expanded: @bk-radius-m;
+  --bk-radius-s: 2px;
+  --bk-radius-m: 4px;
+  --bk-radius-control: 2px;
+  --bk-radius-container: 2px;
+  --bk-radius-tag: 2px;
+  --bk-radius-capsule: 2px;
+  --bk-radius-checkbox: 2px;
+  --bk-radius-expanded: 4px;
 }
 
 :root.bk-radius-new,
 .bk-radius-new {
-  --bk-radius-control: @bk-radius-l;
-  --bk-radius-container: @bk-radius-l;
-  --bk-radius-tag: @bk-radius-m;
-  --bk-radius-capsule: @bk-radius-m;
-  --bk-radius-checkbox: @bk-radius-m;
-  --bk-radius-expanded: @bk-radius-l;
+  --bk-radius-control: 6px;
+  --bk-radius-container: 6px;
+  --bk-radius-tag: 4px;
+  --bk-radius-capsule: 4px;
+  --bk-radius-checkbox: 4px;
+  --bk-radius-expanded: 6px;
 }

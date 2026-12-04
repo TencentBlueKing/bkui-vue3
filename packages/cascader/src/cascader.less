@@ -5,13 +5,13 @@
   box-sizing: border-box;
   padding: 0;
   border: 1px solid @bk-cascader-color-panel-border;
-  border-radius: var(--bk-radius-container);
+  border-radius: @bk-radius-container;
   box-shadow: 0 2px 6px 0 rgba(0, 0, 0, .10);
 
   // 内层同名包装：只裁切直角白底，描边留在外层
   > .@{bk-prefix}-cascader-popover {
     overflow: hidden;
-    border-radius: var(--bk-radius-container);
+    border-radius: @bk-radius-container;
   }
 }
 .@{bk-prefix}-cascader-popover-wrapper {
@@ -35,7 +35,7 @@
   cursor: pointer;
   background: #fff;
   border: 1px solid #c4c6cc;
-  border-radius: var(--bk-radius-control);
+  border-radius: @bk-radius-control;
   outline: none;
 
   &.is-hover:not(.is-disabled) {
@@ -63,7 +63,7 @@
     border-radius: 0;
 
     &.is-disabled {
-      border-radius: var(--bk-radius-s);
+      border-radius: @bk-radius-s;
     }
 
     &:hover:not(.is-disabled) {
@@ -205,7 +205,7 @@
         line-height: 22px;
         cursor: pointer;
         background-color: #f0f1f5;
-        border-radius: var(--bk-radius-tag);
+        border-radius: @bk-radius-tag;
 
         &:hover {
           background: #dcdee5;
