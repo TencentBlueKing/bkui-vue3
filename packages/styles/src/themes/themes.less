@@ -78,7 +78,24 @@
 
 @border-width-base: 1px;
 @border-style-base: solid;
-@border-radius-base: 2px;
+// Official radius scale. Defaults stay none 0, s 2, m 4, l 6, xl 8, xxl 12, full 999.
+@bk-radius-none: 0px;
+@bk-radius-s: 2px;
+@bk-radius-m: 4px;
+@bk-radius-l: 6px;
+@bk-radius-xl: 8px;
+@bk-radius-xxl: 12px;
+@bk-radius-full: 999px;
+// --border-radius-base remains the compatibility alias of s.
+@border-radius-base: @bk-radius-s;
+// Scene tokens stay CSS variables so .bk-radius-new can override them at runtime.
+// The fallback is the compatible pixel value when the variable is unset.
+@bk-radius-control: var(--bk-radius-control, @bk-radius-s);
+@bk-radius-container: var(--bk-radius-container, @bk-radius-s);
+@bk-radius-tag: var(--bk-radius-tag, @bk-radius-s);
+@bk-radius-capsule: var(--bk-radius-capsule, @bk-radius-s);
+@bk-radius-checkbox: var(--bk-radius-checkbox, @bk-radius-s);
+@bk-radius-expanded: var(--bk-radius-expanded, @bk-radius-m);
 @border-style-color: @bk-shared-color-border-default;
 
 

@@ -112,7 +112,7 @@
 
   @btnHeight: @component-size-base;
   @btnPadding: @component-size-base-padding;
-  @btnBorderRadius: @border-radius-base;
+  @btnBorderRadius: @bk-radius-control;
 
   @smallBtnHeight: @component-size-small;
   @smallBtnPadding: @component-size-small-padding;
@@ -186,10 +186,10 @@
 .@{bk-prefix}-radio-capsule {
   padding: 4px;
   background: #f0f1f5;
-  border-radius: 2px;
+  border-radius: @bk-radius-control;
 
   .@{bk-prefix}-radio-button {
-    border-radius: 2px;
+    border-radius: @bk-radius-capsule;
 
     &:before {
       position: absolute;
@@ -254,15 +254,15 @@
 
     &:first-child {
       .@{bk-prefix}-radio-button-label {
-        border-bottom-left-radius: @border-radius-base;
-        border-top-left-radius: @border-radius-base;
+        border-bottom-left-radius: @bk-radius-control;
+        border-top-left-radius: @bk-radius-control;
       }
     }
 
     &:last-child {
       .@{bk-prefix}-radio-button-label {
-        border-top-right-radius: @border-radius-base;
-        border-bottom-right-radius: @border-radius-base;
+        border-top-right-radius: @bk-radius-control;
+        border-bottom-right-radius: @bk-radius-control;
       }
     }
 

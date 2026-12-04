@@ -20,7 +20,7 @@
     cursor: pointer;
     background: @bk-white-color;
     border: 1px solid @bk-light-gray-color;
-    border-radius: 2px;
+    border-radius: @bk-radius-control;
 
     &.active {
       border-color: @bk-primary-color;
@@ -50,7 +50,7 @@
         overflow: hidden;
         font-size: 12px;
         border: solid 1px transparent;
-        border-radius: 2px;
+        border-radius: @bk-radius-tag;
 
         &.tag-item {
           background: #f0f1f5;
@@ -97,7 +97,7 @@
         line-height: 20px;
         color: @bk-default-color;
         background-color: #f0f1f5;
-        border-radius: 2px;
+        border-radius: @bk-radius-tag;
 
         &:hover {
           background-color: #dcdee5;;

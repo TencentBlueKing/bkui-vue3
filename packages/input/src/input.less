@@ -55,7 +55,7 @@
   color: @bk-input-color-text-default;
   background-color: white;
   border: @border-width-base @border-style-base @bk-input-color-border;
-  border-radius: @border-radius-base;
+  border-radius: @bk-radius-control;
   box-sizing: border-box;
   transition: all .3s;
   flex-direction: column;
@@ -87,7 +87,7 @@
     line-height: 1.5;
     text-align: left;
     border: 0;
-    border-radius: @border-radius-base;
+    border-radius: @bk-radius-control;
     outline: none;
     resize: none;
   }
@@ -154,7 +154,7 @@
   height: @component-size-base;
   font-size: @font-size-base;
   border: @border-width-base @border-style-base @bk-input-color-border;
-  border-radius: @border-radius-base;
+  border-radius: @bk-radius-control;
   transition: all .3s;
   .placeholder();
   .disabled();
@@ -171,6 +171,11 @@
     background-color: transparent;
     border-color: transparent;
     border-bottom-color: @bk-input-color-border;
+    border-radius: 0;
+
+    &.is-disabled {
+      border-radius: var(--bk-radius-s);
+    }
 
     &:hover:not(.is-disabled) {
       background-color: @bk-input-color-block-bg;
@@ -305,7 +310,7 @@
     background-color: @bk-input-color-bg;
     background-image: none;
     border: none;
-    border-radius: @border-radius-base;
+    border-radius: @bk-radius-control;
     outline: none;
     box-sizing: border-box;
     transition: all .3s;

@@ -32,10 +32,11 @@
     color: @bk-default-color;
     cursor: pointer;
     border: 1px solid @bk-light-gray-color;
-    border-radius: 2px;
+    border-radius: var(--bk-radius-control);
     outline: none;
 
     &.only-bottom-border {
+      border-radius: var(--bk-radius-s);
       border-color: transparent transparent @bk-light-gray-color transparent;
 
       &:focus {
@@ -134,7 +135,7 @@
   overflow: auto;
   background-color: @bk-date-picker-color-dropdown-bg;
   border: 1px solid @bk-disabled-color;
-  border-radius: 2px;
+  border-radius: var(--bk-radius-container);
   box-shadow: 0 3px 10px rgba(0, 0, 0, .1);
 }
 
@@ -337,10 +338,12 @@
 .@{bk-prefix}-date-picker-cells-cell:hover em {
   /* background-color: #e1ecff; */
   background-color: #f0f1f5;
+  border-radius: 4px;
 }
 
 .@{bk-prefix}-date-picker-cells-cell.@{bk-prefix}-date-picker-cells-cell-range:hover em {
   background-color: #cddffe;
+  border-radius: 0;
 }
 
 .@{bk-prefix}-date-picker-cells-focused em {
@@ -378,11 +381,13 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover em {
 span.@{bk-prefix}-date-picker-cells-cell-disabled,
 span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
   background-color: #f0f1f5;
+  border-radius: 4px;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-today em {
   position: relative;
   color: #3a84ff;
+  border-radius: 4px;
   box-shadow: 0 0 0 1px #a3c5fd inset;
 }
 
@@ -412,7 +417,18 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
 .@{bk-prefix}-date-picker-cells-cell-selected:hover em {
   color: #fff;
   background-color: #3a84ff;
+  border-radius: 4px;
   box-shadow: 0 0 0 1px #3a84ff inset;
+}
+
+.@{bk-prefix}-date-picker-cells-cell-start:not(.@{bk-prefix}-date-picker-cells-cell-end) em,
+.@{bk-prefix}-date-picker-cells-cell-start:not(.@{bk-prefix}-date-picker-cells-cell-end):hover em {
+  border-radius: 4px 0 0 4px;
+}
+
+.@{bk-prefix}-date-picker-cells-cell-end:not(.@{bk-prefix}-date-picker-cells-cell-start) em,
+.@{bk-prefix}-date-picker-cells-cell-end:not(.@{bk-prefix}-date-picker-cells-cell-start):hover em {
+  border-radius: 0 4px 4px 0;
 }
 
 span.@{bk-prefix}-date-picker-cells-cell-disabled.@{bk-prefix}-date-picker-cells-cell-selected em {

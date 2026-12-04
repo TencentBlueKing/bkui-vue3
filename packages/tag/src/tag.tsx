@@ -45,7 +45,7 @@ export default defineComponent({
     type: toType<`${TagStrokeType}`>('tagStorkeType', {}).def(TagStrokeType.UNKNOWN),
     checkable: PropTypes.bool.def(false),
     checked: PropTypes.bool.def(false),
-    radius: PropTypes.string.def('2px'),
+    radius: PropTypes.string.def('var(--bk-radius-tag)'),
     size: PropTypes.size(),
     stopPropagation: PropTypes.bool.def(true),
   },

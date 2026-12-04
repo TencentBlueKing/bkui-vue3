@@ -69,11 +69,27 @@ export const compileStyle = async (url: string) => {
   return { css, varCss, resource: ret.css };
 };
 
+const themeAssignment = /@([^:]+):([^;]+);/gim;
+
+// Scene tokens are already runtime CSS variables. Leave them as Less aliases
+// so the variable build does not redeclare --bk-radius-* as a circular var().
+const isRuntimeCssVariable = (name: string, value: string) => value.trim().startsWith(`var(--${name.trim()}`);
+
 export const compileTheme = async (url: string) => {
   const resource = await readFile(url, 'utf-8');
+  const rootVars = resource
+    .replace(themeAssignment, (match, name: string, value: string) =>
+      isRuntimeCssVariable(name, value) ? '' : `--${name}:${value};`,
+    )
+    .replace(/@([^;]+);/gim, 'var(--$1);');
+  const aliases = resource
+    .replace(themeAssignment, (match, name: string, value: string) =>
+      isRuntimeCssVariable(name, value) ? match : `@${name}: var(--${name});`,
+    )
+    .replace('var(--bk-prefix)', 'bk');
   return `:root {
-    ${resource.replace(/@([^:]+):([^;]+);/gim, '--$1:$2;').replace(/@([^;]+);/gim, 'var(--$1);')}
+    ${rootVars}
   }
-  ${resource.replace(/@([^:]+):([^;]+);/gim, '@$1: var(--$1);').replace('var(--bk-prefix)', 'bk')}
+  ${aliases}
   `;
 };
