@@ -27,12 +27,10 @@
 @import './themes.less';
 
 // Radius mode is separate from color. Default scene tokens stay on s.
-// Use pixel literals here: in the variable build, compileTheme rewrites
-// @bk-radius-s/@bk-radius-m to var(--bk-radius-*), so writing those Less
-// aliases back into :root would create circular custom properties.
+// Do not redeclare --bk-radius-s / --bk-radius-m here: the variable build
+// already publishes the scale from themes.variable.less. Only scene tokens
+// belong in this file; .bk-radius-new overrides those scene tokens only.
 :root {
-  --bk-radius-s: 2px;
-  --bk-radius-m: 4px;
   --bk-radius-control: 2px;
   --bk-radius-container: 2px;
   --bk-radius-tag: 2px;
