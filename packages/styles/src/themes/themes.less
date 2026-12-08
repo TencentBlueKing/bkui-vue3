@@ -50,6 +50,12 @@
 @bk-warning-color: @bk-color-base-warn-2;
 @bk-danger-color: @bk-color-base-danger-2;
 @bk-default-color: @bk-color-base-neutral-2;
+// Design Mode: Text/1 强显示. General strong body/title text (not #63656e).
+@bk-text-color-strong: @bk-color-base-neutral-1;
+// Design Mode: Text/2. Component secondary text. Not a new base stop.
+@bk-text-color-secondary: @bk-color-base-neutral-2;
+// Design Mode: Text/4 失效. Disabled/placeholder-weak text. Not a new base stop.
+@bk-text-color-disabled: @bk-color-base-neutral-4;
 @bk-gray-color: @bk-color-base-neutral-3;
 @bk-light-gray-color: @bk-color-base-neutral-4;
 @bk-white-color: @bk-color-base-neutral-10;
@@ -107,7 +113,7 @@
 @bk-input-color-bg: @bk-color-base-neutral-10;
 @bk-input-color-border: @bk-color-base-neutral-4;
 @input-broder-radius: 3px;
-@input-shadow-color: #a3c5fd;
+@input-shadow-color: @bk-color-base-brand-4;
 @input-horizontal-padding: 8px;
 @bk-input-color-block-bg: @bk-color-base-neutral-8;
 @bk-input-color-block-bg-hover: @bk-color-base-neutral-6;
@@ -227,6 +233,8 @@
 @bk-cascader-color-panel-border: @bk-color-base-neutral-5;
 @bk-cascader-color-panel-hover: @bk-color-base-neutral-8;
 @bk-cascader-color-panel-active: @bk-color-base-brand-6;
+// Selected-hover only. Value aliases Design Mode Brand/5 蓝白.
+@bk-cascader-color-panel-active-hover: @bk-color-base-brand-5;
 @bk-cascader-color-panel-bg-disabled: @bk-color-base-neutral-10;
 
 
@@ -240,6 +248,8 @@
 
 // select theme
 @bk-select-color-option-bg-selected: @bk-color-base-brand-6;
+// Selected-hover fill. Value aliases Design Mode Brand/5 蓝白; CSS name follows existing component-scene convention.
+@bk-select-color-option-bg-selected-hover: @bk-color-base-brand-5;
 @bk-select-color-option-bg-hover: @bk-color-base-neutral-8;
 
 // info-box theme
@@ -265,6 +275,9 @@
 @warning-color: @bk-warning-color;
 @danger-color: @bk-danger-color;
 @default-color: @bk-default-color;
+@text-color-strong: @bk-text-color-strong;
+@text-color-secondary: @bk-text-color-secondary;
+@text-color-disabled: @bk-text-color-disabled;
 @gray-color: @bk-gray-color;
 @light-gray: @bk-light-gray-color;
 @white-color: @bk-white-color;
@@ -348,6 +361,7 @@
 @cascader-panel-border-color: @bk-cascader-color-panel-border;
 @cascader-panel-hover: @bk-cascader-color-panel-hover;
 @cascader-panel-active: @bk-cascader-color-panel-active;
+@cascader-panel-active-hover: @bk-cascader-color-panel-active-hover;
 @cascader-panel-disabled-bg: @bk-cascader-color-panel-bg-disabled;
 @search-select-focus-border-color: @bk-search-select-color-border-focus;
 @search-select-focus-color: @bk-search-icon-color-focus;
@@ -356,6 +370,7 @@
 @search-select-message-color: @bk-search-select-color-validation-text;
 @search-select-menu-border-color: @bk-search-select-color-menu-border;
 @select-active-color: @bk-select-color-option-bg-selected;
+@select-selected-hover-color: @bk-select-color-option-bg-selected-hover;
 @select-hover-color: @bk-select-color-option-bg-hover;
 @sub-title-bg-color: @bk-sub-title-color-bg;
 @image-mask-bg: @bk-image-color-mask-bg;

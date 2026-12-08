@@ -12,14 +12,14 @@
     position: relative;
 
     &:hover {
-      background-color: #f5f7fa;
+      background-color: @bk-input-color-block-bg;
     }
 
     &.is-selected {
-      background-color: #e1ecff;
+      background-color: @bk-select-color-option-bg-selected;
 
       &:hover {
-        background-color: #cddffe;
+        background-color: @bk-select-color-option-bg-selected-hover;
       }
     }
 
@@ -74,7 +74,7 @@
 
     &.is-open {
       .@{bk-prefix}-node-action {
-        color: #63656e;
+        color: @bk-text-color-secondary;
       }
     }
 
@@ -113,7 +113,7 @@
       height: 14px;
       margin-right: 6px;
       line-height: 1;
-      color: #979ba5;
+      color: @bk-gray-color;
     }
 
     .@{bk-prefix}-tree-icon {
@@ -157,7 +157,7 @@
     user-select: none;
 
     &:hover {
-      background-color: #f5f7fa;
+      background-color: @bk-input-color-block-bg;
     }
   }
 
@@ -191,7 +191,7 @@
       display: block;
       height: 2px;
       border-radius: 1px;
-      background-color: #3a84ff;
+      background-color: @bk-primary-color;
       content: '';
       pointer-events: none;
     }
@@ -206,7 +206,7 @@
   }
 
   &-drop-inner {
-    background-color: rgba(58, 132, 255, 0.08);
-    box-shadow: inset 0 0 0 1px rgba(58, 132, 255, 0.28);
+    background-color: color-mix(in srgb, @bk-primary-color 8%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, @bk-primary-color 28%, transparent);
   }
 }

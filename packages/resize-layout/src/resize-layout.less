@@ -4,7 +4,7 @@
   display: flex;
 
   &-border {
-    border: 1px solid #dcdee5;
+    border: 1px solid @bk-border-color;
   }
 
   &-collapsed {
@@ -31,7 +31,7 @@
     flex-direction: row;
 
     & > .@{bk-prefix}-resize-layout-aside {
-      border-right: 1px solid #dcdee5;
+      border-right: 1px solid @bk-border-color;
 
       &:after {
         top: 50%;
@@ -62,7 +62,7 @@
     flex-direction: row-reverse;
 
     & > .@{bk-prefix}-resize-layout-aside {
-      border-left: 1px solid #dcdee5;
+      border-left: 1px solid @bk-border-color;
 
       &:after {
         top: 50%;
@@ -93,7 +93,7 @@
     flex-direction: column;
 
     & > .@{bk-prefix}-resize-layout-aside {
-      border-bottom: 1px solid #dcdee5;
+      border-bottom: 1px solid @bk-border-color;
 
       &:after {
         bottom: 1px;
@@ -125,7 +125,7 @@
     flex-direction: column-reverse;
 
     & > .@{bk-prefix}-resize-layout-aside {
-      border-top: 1px solid #dcdee5;
+      border-top: 1px solid @bk-border-color;
 
       &:after {
         top: 1px;
@@ -161,7 +161,7 @@
       position: absolute;
       width: 2px;
       height: 2px;
-      color: #c4c6cc;
+      color: @bk-light-gray-color;
       background: currentColor;
       content: '';
       box-shadow: 0 4px 0 0 currentColor, 0 8px 0 0 currentColor, 0 -4px 0 0 currentColor, 0 -8px 0 0 currentColor;
@@ -189,14 +189,14 @@
       &.right {
         top: 0;
         height: 100%;
-        border-left: 2px solid #3a84ff;
+        border-left: 2px solid @bk-primary-color;
       }
 
       &.top,
       &.bottom {
         left: 0;
         width: 100%;
-        border-top: 2px solid #3a84ff;
+        border-top: 2px solid @bk-primary-color;
       }
     }
 
@@ -207,15 +207,15 @@
       height: 64px;
       font-size: 20px;
       line-height: 64px;
-      color: #fff;
+      color: @bk-white-color;
       text-align: center;
       text-indent: -2px;
       cursor: pointer;
-      background: #dcdee5;
+      background: @bk-border-color;
       border-radius: 0 @bk-radius-expanded @bk-radius-expanded 0;
 
       &:hover {
-        background: #3a84ff;
+        background: @bk-primary-color;
       }
     }
   }

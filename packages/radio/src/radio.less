@@ -68,10 +68,10 @@
   display: inline-block;
   width: @line-height-base;
   height: @line-height-base;
-  color: #fff;
+  color: @bk-white-color;
   vertical-align: middle;
   cursor: pointer;
-  background-color: #fff;
+  background-color: @bk-white-color;
   border: @border-width-base @border-style-base @bk-light-gray-color;
   border-radius: 50%;
   outline: none;
@@ -185,7 +185,7 @@
 
 .@{bk-prefix}-radio-capsule {
   padding: 4px;
-  background: #f0f1f5;
+  background: @bk-table-color-row-bg-active;
   border-radius: @bk-radius-control;
 
   .@{bk-prefix}-radio-button {
@@ -199,7 +199,7 @@
       width: 1px;
       height: 12px;
       margin-top: -6px;
-      background: #dcdee5;
+      background: @bk-border-color;
       content: '';
     }
 
@@ -217,7 +217,7 @@
   }
 
   .is-checked {
-    background: #fff;
+    background: @bk-white-color;
 
     &:before {
       display: none;
@@ -228,7 +228,7 @@
     background: @bk-white-color;
 
     .@{bk-prefix}-radio-button-label {
-      color: #4d4f56;
+      color: @bk-default-color;
     }
   }
 }

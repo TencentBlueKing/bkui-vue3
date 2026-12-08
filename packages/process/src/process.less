@@ -31,7 +31,7 @@
 
     &.active,
     &:hover {
-      color: #fff;
+      color: @bk-white-color;
       background: @bk-primary-color;
       border-color: @bk-primary-color;
     }
@@ -82,7 +82,7 @@
     line-height: 24px;
     color: @bk-default-color;
     text-align: center;
-    background-color: #f0f1f5;
+    background-color: @bk-table-color-row-bg-active;
     flex: 1;
 
     .display {
@@ -117,7 +117,7 @@
       width: 0;
       height: 0;
       border: 12px solid;
-      border-color: transparent transparent transparent #fff;
+      border-color: transparent transparent transparent @bk-white-color;
       content: '';
     }
 
@@ -129,7 +129,7 @@
       width: 0;
       height: 0;
       border: 12px solid;
-      border-color: transparent transparent transparent #f0f1f5;
+      border-color: transparent transparent transparent @bk-table-color-row-bg-active;
       content: '';
     }
 
@@ -159,7 +159,7 @@
     }
 
     &.success {
-      color: #fff;
+      color: @bk-white-color;
       background: @bk-success-color;
 
       &::after {
@@ -173,7 +173,7 @@
     }
 
     &.current {
-      color: #fff;
+      color: @bk-white-color;
       background: @bk-primary-color;
 
       &::after {
@@ -186,7 +186,7 @@
     }
 
     &.error {
-      color: #fff;
+      color: @bk-white-color;
       background: @bk-danger-color;
 
       &::after {

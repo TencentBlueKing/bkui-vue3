@@ -42,7 +42,7 @@
 }
 
 .@{bk-prefix}-select {
-  .select-icon(@fontSize: 20px, @color: #979ba5) {
+  .select-icon(@fontSize: 20px, @color: @bk-gray-color) {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -100,7 +100,7 @@
     &.normal {
       .@{bk-prefix}-select-trigger .@{bk-prefix}-select-tag {
         border-color: @bk-primary-color;
-        box-shadow: 0px 0px 3px 0px #a3c5fd;
+        box-shadow: 0px 0px 3px 0px @input-shadow-color;
       }
     }
 
@@ -136,7 +136,7 @@
   &.is-disabled {
     .@{bk-prefix}-input--text {
       cursor: not-allowed;
-      background-color: #fafbfd;
+      background-color: @bk-whitesmoke-color;
     }
   }
 
@@ -211,13 +211,13 @@
       }
 
       &:not(.is-disabled,.is-simplicity):hover {
-        border-color: #979ba5;
+        border-color: @bk-gray-color;
       }
 
       &.is-disabled {
         cursor: not-allowed;
-        background-color: #fafbfd;
-        border-color: #dcdee5;
+        background-color: @bk-whitesmoke-color;
+        border-color: @bk-border-color;
 
         input {
           cursor: not-allowed;
@@ -227,7 +227,7 @@
           cursor: not-allowed;
 
           &:hover {
-            background-color: #f0f1f5;
+            background-color: @bk-table-color-row-bg-active;
           }
 
           .@{bk-prefix}-tag-close {
@@ -269,11 +269,11 @@
       right: 4px;
       cursor: pointer;
       transition: all .1s;
-      .select-icon(14px, #c4c6cc);
+      .select-icon(14px, @bk-light-gray-color);
       .fix-icon();
 
       &:hover {
-        color: #979ba5;
+        color: @bk-gray-color;
       }
     }
 
@@ -289,9 +289,9 @@
     height: 100%;
     padding: 0 10px;
     margin-right: 10px;
-    color: #63656e;
+    color: @bk-text-color-secondary;
     background-color: @bk-select-color-option-bg-hover;
-    border-right: 1px solid #c4c6cc;
+    border-right: 1px solid @bk-light-gray-color;
   }
 }
 
@@ -307,7 +307,7 @@
         .@{bk-prefix}-select-empty {
           .flex-center();
           height: 56px;
-          color: #63656e;
+          color: @bk-text-color-secondary;
 
           .spinner {
             display: flex;
@@ -317,7 +317,7 @@
             height: 14px;
             margin-right: 4px;
             font-size: 14px;
-            color: #c4c6cc;
+            color: @bk-light-gray-color;
           }
 
           span {
@@ -344,8 +344,8 @@
           display: flex;
           align-items: center;
           height: 40px;
-          background-color: #fafbfd;
-          border-top: 1px solid #dcdee5;
+          background-color: @bk-whitesmoke-color;
+          border-top: 1px solid @bk-border-color;
           border-radius: 0 0 @bk-radius-container @bk-radius-container;
         }
 
@@ -375,7 +375,7 @@
             }
 
             &.is-disabled {
-              color: #c4c6cc;
+              color: @bk-light-gray-color;
               cursor: not-allowed;
 
               &:hover {
@@ -396,7 +396,7 @@
           align-items: center;
           min-height: 32px;
           padding: 0 12px;
-          color: #63656e;
+          color: @bk-text-color-secondary;
           text-align: left;
           cursor: pointer;
           user-select: none;
@@ -430,21 +430,21 @@
           }
 
           &:hover {
-            color: #63656e;
+            color: @bk-text-color-secondary;
             background-color: @bk-select-color-option-bg-hover;
           }
 
           &.is-selected:not(.is-checkbox) {
-            color: #3a84ff;
-            background-color: #e1ecff;
+            color: @bk-primary-color;
+            background-color: @bk-select-color-option-bg-selected;
           }
 
           &.is-selected.is-hover {
-            background-color: #cddffe;
+            background-color: @bk-select-color-option-bg-selected-hover;
           }
 
           &.is-disabled {
-            color: #c4c6cc;
+            color: @bk-light-gray-color;
             cursor: not-allowed;
             background-color: transparent;
           }
@@ -453,7 +453,7 @@
             padding-right: 32px;
 
             &.is-selected {
-              background-color: #fff
+              background-color: @bk-white-color
             }
 
             &.is-hover {
@@ -493,7 +493,7 @@
             height: 32px;
             padding: 0 8px;
             line-height: 32px;
-            color: #979ba5;
+            color: @bk-gray-color;
             text-align: left;
 
             &.collapsible {
@@ -504,7 +504,7 @@
             // 这里补齐 disabled 的 label 样式
             &.disabled {
               .default-group-label {
-                color: #c4c6cc;
+                color: @bk-light-gray-color;
                 cursor: not-allowed;
               }
             }
@@ -518,7 +518,7 @@
 
           &.disabled {
             .default-group-label {
-              color: #c4c6cc;
+              color: @bk-light-gray-color;
               cursor: not-allowed;
             }
           }
@@ -585,11 +585,11 @@
             height: 14px;
             margin-right: 2px;
             font-size: 14px;
-            color: #c4c6cc;
+            color: @bk-light-gray-color;
             cursor: pointer;
 
             &:hover {
-              color: #979ba5;
+              color: @bk-gray-color;
             }
           }
         }

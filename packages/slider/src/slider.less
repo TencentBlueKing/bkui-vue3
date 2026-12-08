@@ -12,7 +12,7 @@
     vertical-align: middle;
     cursor: pointer;
     background: @bk-slider-color-bg-default;
-    border-radius: 2px;
+    border-radius: @bk-radius-control;
     opacity: 1;
 
     .@{bk-prefix}-slider-bar {
@@ -85,7 +85,7 @@
     position: absolute;
     width: 4px;
     height: 4px;
-    background-color: #fff;
+    background-color: @bk-white-color;
     border-radius: 100%;
     transform: translateX(-50%);
 
@@ -99,7 +99,7 @@
         width: 10px;
         height: 10px;
         border-radius: 50%;
-        background-color: #fff;
+        background-color: @bk-white-color;
         border: solid 1px @bk-primary-color;
       }
     }
@@ -159,22 +159,22 @@
   .slider-button {
     width: 12px;
     height: 12px;
-    background-color: #fff;
+    background-color: @bk-white-color;
     border: 2px solid @bk-primary-color;
     border-radius: 50%;
     transition: .2s;
     user-select: none;
 
     &-disable {
-      border: 2px solid #979ba5;
+      border: 2px solid @bk-gray-color;
     }
 
     &:hover {
-      box-shadow: 0px 0px 0px 4px rgba(58, 132, 255, .30);
+      box-shadow: 0px 0px 0px 4px color-mix(in srgb, @bk-primary-color 30%, transparent);
     }
 
     &:focus {
-      box-shadow: 0px 0px 10px 0px rgba(58, 132, 255, .9);
+      box-shadow: 0px 0px 10px 0px color-mix(in srgb, @bk-primary-color 90%, transparent);
     }
   }
 

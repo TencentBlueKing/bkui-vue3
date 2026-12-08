@@ -16,7 +16,7 @@
   .@{bk-prefix}__rail-y:focus,
   .@{bk-prefix}__rail-x.@{bk-prefix}--clicking,
   .@{bk-prefix}__rail-y.@{bk-prefix}--clicking {
-    background-color: #f0f1f5;
+    background-color: @bk-table-color-row-bg-active;
   }
 
   /*
@@ -75,7 +75,7 @@
  * Scrollbar thumb styles
  */
   .@{bk-prefix}__thumb-x {
-    background-color: #dcdee5;
+    background-color: @bk-border-color;
     border-radius: 8px;
     transition:
       background-color 0.2s linear,
@@ -86,7 +86,7 @@
   }
 
   .@{bk-prefix}__thumb-y {
-    background-color: #dcdee5;
+    background-color: @bk-border-color;
     border-radius: 8px;
     transition:
       background-color 0.2s linear,
@@ -99,14 +99,14 @@
   .@{bk-prefix}__rail-x:hover > .@{bk-prefix}__thumb-x,
   .@{bk-prefix}__rail-x:focus > .@{bk-prefix}__thumb-x,
   .@{bk-prefix}__rail-x.@{bk-prefix}--clicking .@{bk-prefix}__thumb-x {
-    background-color: #979ba5;
+    background-color: @bk-gray-color;
     height: 10px;
   }
 
   .@{bk-prefix}__rail-y:hover > .@{bk-prefix}__thumb-y,
   .@{bk-prefix}__rail-y:focus > .@{bk-prefix}__thumb-y,
   .@{bk-prefix}__rail-y.@{bk-prefix}--clicking .@{bk-prefix}__thumb-y {
-    background-color: #979ba5;
+    background-color: @bk-gray-color;
     width: 10px;
   }
 

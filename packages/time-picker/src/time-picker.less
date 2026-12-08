@@ -5,9 +5,9 @@
   font-size: 14px;
   font-weight: 700;
   line-height: 46px;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   text-align: center;
-  border-bottom: 1px solid #dcdee5;
+  border-bottom: 1px solid @bk-border-color;
 }
 
 .@{bk-prefix}-time-picker-cells {
@@ -19,10 +19,11 @@
     height: 32px;
     padding-top: 6px;
     margin-top: 0;
-    color: #3a84ff;
+    color: @bk-primary-color;
     text-align: left;
     pointer-events: none;
-    background-color: rgba(58,132,255,.16);
+    background-color: color-mix(in srgb, @bk-primary-color 16%, transparent);
+    border-radius: @bk-radius-expanded;
     content: '';
     box-sizing: border-box;
     box-sizing: border-box;
@@ -38,7 +39,7 @@
   z-index: 1;
   width: 2px;
   padding-top: 2px;
-  background-color: #3a84ff;
+  background-color: @bk-primary-color;
   border-radius: 50%;
   content: '';
 }
@@ -51,7 +52,7 @@
   z-index: 1;
   width: 2px;
   padding-top: 2px;
-  background-color: #3a84ff;
+  background-color: @bk-primary-color;
   border-radius: 50%;
   content: '';
 }
@@ -68,13 +69,13 @@
   width: 33.33%;
   font-size: 14px;
   font-weight: 700;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   text-align: center;
   list-style: none
 }
 
 .@{bk-prefix}-time-picker-cells-title-wrapper .@{bk-prefix}-time-picker-cells-title.active {
-  color: #3a84ff;
+  color: @bk-primary-color;
 }
 
 .@{bk-prefix}-time-picker-cells-title-wrapper .@{bk-prefix}-time-picker-cells-title:nth-of-type(1):before {
@@ -84,7 +85,7 @@
   z-index: 1;
   width: 2px;
   padding-top: 2px;
-  background-color: #3a84ff;
+  background-color: @bk-primary-color;
   border-radius: 50%;
   content: '';
 }
@@ -96,7 +97,7 @@
   z-index: 1;
   width: 2px;
   padding-top: 2px;
-  background-color: #3a84ff;
+  background-color: @bk-primary-color;
   border-radius: 50%;
   content: '';
 }
@@ -148,7 +149,7 @@
   margin: 0;
   font-size: 12px;
   line-height: 32px;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   text-align: center;
   list-style: none;
   cursor: pointer;
@@ -158,23 +159,23 @@
 }
 
 .@{bk-prefix}-time-picker-cells-list .@{bk-prefix}-time-picker-cells-ul .@{bk-prefix}-time-picker-cells-cell:hover {
-  color: #3a84ff;
+  color: @bk-primary-color;
 }
 
 .@{bk-prefix}-time-picker-cells-list .@{bk-prefix}-time-picker-cells-ul .@{bk-prefix}-time-picker-cells-cell-disabled {
-  color: #c4c6cc;
+  color: @bk-light-gray-color;
   cursor: not-allowed
 }
 
 .@{bk-prefix}-time-picker-cells-list .@{bk-prefix}-time-picker-cells-ul .@{bk-prefix}-time-picker-cells-cell-disabled:hover {
-  color: #c4c6cc;
+  color: @bk-light-gray-color;
   cursor: not-allowed;
-  background-color: #fff;
+  background-color: @bk-white-color;
 }
 
 .@{bk-prefix}-time-picker-cells-list .@{bk-prefix}-time-picker-cells-ul .@{bk-prefix}-time-picker-cells-cell-selected,
 .@{bk-prefix}-time-picker-cells-list .@{bk-prefix}-time-picker-cells-ul .@{bk-prefix}-time-picker-cells-cell-selected:hover {
-  color: #3a84ff;
+  color: @bk-primary-color;
 }
 
 .@{bk-prefix}-time-picker-header {
@@ -182,9 +183,9 @@
   font-size: 14px;
   font-weight: 700;
   line-height: 46px;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   text-align: center;
-  border-bottom: 1px solid #dcdee5;
+  border-bottom: 1px solid @bk-border-color;
 }
 
 .@{bk-prefix}-time-picker-with-range .@{bk-prefix}-picker-panel-content {
