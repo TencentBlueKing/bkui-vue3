@@ -193,7 +193,7 @@
     cursor: pointer;
 
     &:hover {
-      background-color: @bk-select-color-option-bg-selected;
+      background-color: @bk-color-base-brand-6;
     }
   }
 
@@ -209,13 +209,13 @@
       cursor: pointer;
 
       &:hover {
-        background-color: @bk-input-color-block-bg;
+        background-color: @bk-color-base-neutral-8;
       }
     }
 
     .shortcuts-item-active {
       color: @bk-primary-color;
-      background-color: @bk-select-color-option-bg-selected;
+      background-color: @bk-color-base-brand-6;
     }
   }
 }
@@ -337,18 +337,18 @@
 
 .@{bk-prefix}-date-picker-cells-cell:hover em {
   /* background-color: #e1ecff; */
-  background-color: @bk-table-color-row-bg-active;
+  background-color: @bk-color-base-neutral-7;
   border-radius: @bk-radius-expanded;
 }
 
 .@{bk-prefix}-date-picker-cells-cell.@{bk-prefix}-date-picker-cells-cell-range:hover em {
-  background-color: @bk-select-color-option-bg-selected-hover;
+  background-color: @bk-color-base-brand-5;
   border-radius: 0;
 }
 
 .@{bk-prefix}-date-picker-cells-focused em {
   color: @bk-primary-color;
-  box-shadow: 0 0 0 1px @input-shadow-color inset;
+  box-shadow: 0 0 0 1px @bk-color-base-brand-4 inset;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-prev-month em,
@@ -380,7 +380,7 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover em {
 
 span.@{bk-prefix}-date-picker-cells-cell-disabled,
 span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
-  background-color: @bk-table-color-row-bg-active;
+  background-color: @bk-color-base-neutral-7;
   border-radius: @bk-radius-expanded;
 }
 
@@ -388,7 +388,7 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
   position: relative;
   color: @bk-primary-color;
   border-radius: @bk-radius-expanded;
-  box-shadow: 0 0 0 1px @input-shadow-color inset;
+  box-shadow: 0 0 0 1px @bk-color-base-brand-4 inset;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-range {
@@ -402,7 +402,7 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
     left: 0;
     display: block;
     content: '';
-    background: @bk-select-color-option-bg-selected;
+    background: @bk-color-base-brand-6;
     border: 0;
     border-radius: 0;
   }

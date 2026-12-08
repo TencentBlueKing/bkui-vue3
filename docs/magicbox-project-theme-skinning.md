@@ -34,10 +34,10 @@
 | **基础层** | color / 色板 | `Brand/1`…`Brand/7`、`Neutral/0`…、`Text/1`…、`Warn/2`、`Success/2`、`Danger/2` 等 | 只存色值（或项目 mode 下的本地差值） |
 | **场景层** | Design Mode / 场景 | 按钮默认底、Tag 背景、链接色、导航顶栏等 | **引用**基础变量，组件实例绑定场景变量 |
 
-前端对应关系（示意）：
+前端对应关系（示意，以 `packages/styles/src/themes/themes.less` 为准）：
 
-- 基础：`--bk-color-base-brand-2`、`--bk-color-base-neutral-5` …
-- 场景：`--bk-primary`、`--bk-text-color-secondary`、`--bk-color-picker-…` …（经场景入口消费基础色）
+- 基础：`--bk-color-base-brand-2`、`--bk-color-base-neutral-5` …（`Text/1`…`Text/4` 复用 `--bk-color-base-neutral-1`…`--bk-color-base-neutral-4`，前端无 `--bk-color-base-text-*`；`Neutral/0` 为黑 `--bk-color-base-black`，`Neutral/10` 为白 `--bk-color-base-neutral-10`）
+- 场景：`--bk-primary-color`、`--bk-text-color-secondary`、`--bk-select-color-option-bg-selected` …（经场景入口消费基础色）
 
 原则：**组件只认场景变量；场景变量只认基础变量名（alias），不在场景上写死 hex。**
 
@@ -55,13 +55,14 @@
 | xxl | 12 |
 | full | 999 |
 
-场景变量示例（引用档名，不写死 px）：
+场景变量项目换肤示例（引用档名，不写死 px；官方默认兼容值见 `docs/radius-mode.md`）：
 
-| 场景变量 | 默认引用 | 生效值 | 用途 |
+| 场景变量 | 项目示例引用 | 生效值 | 用途 |
 | --- | --- | ---: | --- |
-| `--bk-radius-control` / 展开面 `--bk-radius-expanded` | l | 6 | 按钮、输入等控件 |
-| `--bk-radius-tag` / 胶囊 / 复选 | m | 4 | 标签类 |
-| `--bk-radius-container` | xl | 8 | 卡片、容器 |
+| `--bk-radius-control` | l | 6 | 按钮、输入、选择等控件（官方默认 `s` / `2px`） |
+| `--bk-radius-expanded` | l | 6 | 仅用于默认 `4px` 的展开态：Tab 卡片及已拍板的 DatePicker 日格 / TimePicker 选中条（官方默认 `m` / `4px`）；下拉弹出面板不绑此项 |
+| `--bk-radius-tag` / `--bk-radius-capsule` / `--bk-radius-checkbox` | m | 4 | 标签、胶囊、复选类（官方默认 `s` / `2px`） |
+| `--bk-radius-container` | xl | 8 | 卡片、对话框及 Select / Dropdown / Table 过滤 / TagInput 等下拉弹出容器（官方默认 `s` / `2px`） |
 
 **禁止**整包套用官方 `.bk-radius-new`（会把控件和容器都指到同一档，卡片拿不到独立圆角）。  
 **禁止**在场景变量上写死 `8` 之类字面量（除非 §3.2 的项目级特例）。
@@ -193,28 +194,29 @@ html.project-root,
 | Brand/1 | | | Y/N | | --bk-color-base-brand-1 |
 | Brand/2 | | | | | --bk-color-base-brand-2 |
 | Brand/3 | | | | | --bk-color-base-brand-3 |
-| Brand/4 | | | | | |
-| Brand/6 | | | | | |
-| Brand/7 | | | | | |
-| Text/1 | | | | | |
-| Text/2 | | | | | |
-| Text/3 | | | | | |
-| Text/4 | | | | | |
-| Neutral/0 | | | | | |
-| Neutral/5 | | | | | |
-| Neutral/6 | | | | | |
-| Neutral/7 | | | | | |
-| Neutral/8 | | | | | |
-| Neutral/9 | | | | | |
-| Warn/2 | | | | | |
-| Warn/4 | | | | | |
-| Warn/7 | | | | | |
-| Success/2 | | | | | |
-| Success/4 | | | | | |
-| Success/7 | | | | | |
-| Danger/2 | | | | | |
-| Danger/4 | | | | | |
-| Danger/7 | | | | | |
+| Brand/4 | | | | | --bk-color-base-brand-4 |
+| Brand/6 | | | | | --bk-color-base-brand-6 |
+| Brand/7 | | | | | --bk-color-base-brand-7 |
+| Text/1 | | | | | --bk-color-base-neutral-1 |
+| Text/2 | | | | | --bk-color-base-neutral-2 |
+| Text/3 | | | | | --bk-color-base-neutral-3 |
+| Text/4 | | | | | --bk-color-base-neutral-4 |
+| Neutral/0 | | | | | --bk-color-base-black |
+| Neutral/5 | | | | | --bk-color-base-neutral-5 |
+| Neutral/6 | | | | | --bk-color-base-neutral-6 |
+| Neutral/7 | | | | | --bk-color-base-neutral-7 |
+| Neutral/8 | | | | | --bk-color-base-neutral-8 |
+| Neutral/9 | | | | | --bk-color-base-neutral-9 |
+| Neutral/10 | | | | | --bk-color-base-neutral-10 |
+| Warn/2 | | | | | --bk-color-base-warn-2 |
+| Warn/4 | | | | | --bk-color-base-warn-4 |
+| Warn/7 | | | | | --bk-color-base-warn-7 |
+| Success/2 | | | | | --bk-color-base-success-2 |
+| Success/4 | | | | | --bk-color-base-success-4 |
+| Success/7 | | | | | --bk-color-base-success-7 |
+| Danger/2 | | | | | --bk-color-base-danger-2 |
+| Danger/4 | | | | | --bk-color-base-danger-4 |
+| Danger/7 | | | | | --bk-color-base-danger-7 |
 | （按需续行） | | | | | |
 
 填写规则：
@@ -234,9 +236,11 @@ html.project-root,
 | 场景变量（Figma / CSS） | 引用官方七档 | 生效 px | 用途 | 是否已从旧档迁出 |
 | --- | --- | ---: | --- | --- |
 | control / --bk-radius-control | l | 6 | 控件 | |
-| expanded / --bk-radius-expanded | l | 6 | 展开面 | |
+| expanded / --bk-radius-expanded | l | 6 | 仅 Tab 卡片、已拍板 DatePicker 日格 / TimePicker 选中条（下拉容器走 container） | |
 | tag / --bk-radius-tag | m | 4 | 标签 | |
-| container / --bk-radius-container | xl | 8 | 卡片容器 | |
+| capsule / --bk-radius-capsule | m | 4 | 胶囊 | |
+| checkbox / --bk-radius-checkbox | m | 4 | 复选框 | |
+| container / --bk-radius-container | xl | 8 | 卡片、对话框、下拉弹出容器 | |
 
 ### 4.5 圆角 · 项目级特例
 

@@ -10,16 +10,17 @@ color_base,Brand/3,,,,--bk-color-base-brand-3,hover
 color_base,Brand/4,,,,--bk-color-base-brand-4,
 color_base,Brand/6,,,,--bk-color-base-brand-6,
 color_base,Brand/7,,,,--bk-color-base-brand-7,
-color_base,Text/1,,,,--bk-color-base-text-1,
-color_base,Text/2,,,,--bk-color-base-text-2,
-color_base,Text/3,,,,--bk-color-base-text-3,勿并Text/分组
-color_base,Text/4,,,,--bk-color-base-text-4,
-color_base,Neutral/0,,,,--bk-color-base-neutral-0,
+color_base,Text/1,,,,--bk-color-base-neutral-1,与Neutral/1同基础档（前端无--bk-color-base-text-*）
+color_base,Text/2,,,,--bk-color-base-neutral-2,与Neutral/2同基础档
+color_base,Text/3,,,,--bk-color-base-neutral-3,与Neutral/3同基础档；勿并Text/分组
+color_base,Text/4,,,,--bk-color-base-neutral-4,与Neutral/4同基础档
+color_base,Neutral/0,,,,--bk-color-base-black,黑色 #000000；白底见Neutral/10
 color_base,Neutral/5,,,,--bk-color-base-neutral-5,
 color_base,Neutral/6,,,,--bk-color-base-neutral-6,
 color_base,Neutral/7,,,,--bk-color-base-neutral-7,
 color_base,Neutral/8,,,,--bk-color-base-neutral-8,
 color_base,Neutral/9,,,,--bk-color-base-neutral-9,
+color_base,Neutral/10,,,,--bk-color-base-neutral-10,白色 #FFFFFF（alias --bk-color-base-white）
 color_base,Warn/2,,,,--bk-color-base-warn-2,
 color_base,Warn/4,,,,--bk-color-base-warn-4,
 color_base,Warn/7,,,,--bk-color-base-warn-7,
@@ -31,7 +32,9 @@ color_base,Danger/4,,,,--bk-color-base-danger-4,
 color_base,Danger/7,,,,--bk-color-base-danger-7,
 color_extra,PROJECT/example,,,,--project-extra-example,仅无法用官方结构名时
 radius_scene,--bk-radius-control,,l→6,,tier=l,勿写死px
-radius_scene,--bk-radius-expanded,,l→6,,tier=l,
+radius_scene,--bk-radius-expanded,,l→6,,tier=l,仅Tab卡片/已拍板DatePicker日格与TimePicker选中条；下拉容器走container
 radius_scene,--bk-radius-tag,,m→4,,tier=m,
-radius_scene,--bk-radius-container,,xl→8,,tier=xl,勿整包.bk-radius-new
+radius_scene,--bk-radius-capsule,,m→4,,tier=m,
+radius_scene,--bk-radius-checkbox,,m→4,,tier=m,
+radius_scene,--bk-radius-container,,xl→8,,tier=xl,卡片/对话框/下拉弹出容器；勿整包.bk-radius-new
 instance_rebind,Button/primary/hover,,Brand/3,,,实例改绑；勿改官方主组件

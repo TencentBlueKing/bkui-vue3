@@ -15,11 +15,11 @@
 ## 场景变量（组件用这些，不要写死像素）
 
 - `--bk-radius-control` / `@bk-radius-control`：按钮、输入、选择等控件
-- `--bk-radius-container` / `@bk-radius-container`：卡片、下拉、对话框等容器
+- `--bk-radius-container` / `@bk-radius-container`：卡片、对话框，以及 Select / Dropdown / Table 过滤 / TagInput 等下拉弹出容器
 - `--bk-radius-tag` / `@bk-radius-tag`
 - `--bk-radius-capsule` / `@bk-radius-capsule`
 - `--bk-radius-checkbox` / `@bk-radius-checkbox`
-- `--bk-radius-expanded` / `@bk-radius-expanded`
+- `--bk-radius-expanded` / `@bk-radius-expanded`：仅用于默认即 `4px` 的展开态元素（Tab 卡片及已拍板的 DatePicker 日格 / TimePicker 选中条）；下拉弹出容器走 `container`，不绑 `expanded`
 
 | 变量 | 兼容（默认） | 官方新圆角（`bk-radius-new`） |
 | --- | --- | --- |
