@@ -4,43 +4,43 @@
   display: none;
   padding: 7px 14px;
   font-size: 12px;
-  color: #fff;
+  color: @bk-white-color;
   background: #333;
   border-radius: @bk-radius-container;
-  border: 1px solid #dcdee5;
+  border: 1px solid @bk-border-color;
   &.light {
-    color: #63656e;
-    background: #fff;
+    color: @bk-text-color-secondary;
+    background: @bk-white-color;
     box-shadow: rgb(220, 222, 229) 0 0 6px 0;
     &[data-popper-placement^='top'] {
         .@{bk-prefix}-popper-arrow{
           &::before{
-            border-right: 1px solid #dcdee5;
-            border-bottom: 1px solid #dcdee5;
+            border-right: 1px solid @bk-border-color;
+            border-bottom: 1px solid @bk-border-color;
         }
       }
     }
     &[data-popper-placement^='right'] {
         .@{bk-prefix}-popper-arrow{
           &::before{
-            border-left: 1px solid #dcdee5;
-            border-bottom: 1px solid #dcdee5;
+            border-left: 1px solid @bk-border-color;
+            border-bottom: 1px solid @bk-border-color;
         }
       }
     }  
     &[data-popper-placement^='left'] {
         .@{bk-prefix}-popper-arrow{
           &::before{
-            border-right: 1px solid #dcdee5;
-            border-top: 1px solid #dcdee5;
+            border-right: 1px solid @bk-border-color;
+            border-top: 1px solid @bk-border-color;
         }
       }
     } 
     &[data-popper-placement^='bottom'] {
         .@{bk-prefix}-popper-arrow{
           &::before{
-            border-left: 1px solid #dcdee5;
-            border-top: 1px solid #dcdee5;
+            border-left: 1px solid @bk-border-color;
+            border-top: 1px solid @bk-border-color;
         }
       }
     } 

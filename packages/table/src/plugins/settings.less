@@ -6,8 +6,8 @@
 
     .setting-content {
       width: 515px;
-      border: 1px solid #dcdee5;
-      border-radius: 2px;
+      border: 1px solid @bk-border-color;
+      border-radius: @bk-radius-container;
       opacity: 1;
 
       .setting-head {
@@ -18,7 +18,7 @@
         font-size: 16px;
         font-weight: 400;
         line-height: 32px;
-        color: #313238;
+        color: @bk-text-color-strong;
 
         .icon-close-action {
           position: absolute;
@@ -33,7 +33,7 @@
           margin: 24px 0;
           font-size: 20px;
           line-height: 26px;
-          color: #313238;
+          color: @bk-text-color-strong;
         }
       }
 
@@ -46,23 +46,23 @@
           display: flex;
           font-size: 14px;
           line-height: 19px;
-          color: #63656e;
+          color: @bk-text-color-secondary;
           justify-content: space-between;
 
           .field-setting-label {
             height: 22px;
             font-size: 14px;
             line-height: 22px;
-            color: #313238;
+            color: @bk-text-color-strong;
             text-align: left;
           }
 
           .limit {
-            color: #c4c6cc;
+            color: @bk-light-gray-color;
           }
 
           .check-all {
-            color: #3a84ff;
+            color: @bk-primary-color;
             cursor: pointer;
           }
         }
@@ -103,25 +103,25 @@
           display: flex;
           height: 76px;
           font-size: 14px;
-          border-top: solid 1px #f0f1f5;
+          border-top: solid 1px @bk-table-color-row-bg-active;
           align-items: center;
 
           .line-size {
             display: flex;
             width: 68px;
             height: 26px;
-            color: #63656e;
+            color: @bk-text-color-secondary;
             cursor: pointer;
 
-            border: 1px solid #c4c6cc;
+            border: 1px solid @bk-light-gray-color;
             justify-content: center;
             align-items: center;
 
 
             &.active {
-              color: #3a84ff;
-              background: #e1ecff;
-              border: 1px solid #a3c5fd;
+              color: @bk-primary-color;
+              background: @bk-color-base-brand-6;
+              border: 1px solid @bk-color-base-brand-4;
             }
 
             &:not(.active) {
@@ -130,8 +130,8 @@
             }
 
             &:first-child {
-              border-right: 1px solid #c4c6cc;
-              border-left: 1px solid #c4c6cc;
+              border-right: 1px solid @bk-light-gray-color;
+              border-left: 1px solid @bk-light-gray-color;
               border-bottom-left-radius: 2px;
               border-top-left-radius: 2px;
 
@@ -141,8 +141,8 @@
             }
 
             &:last-child {
-              border-right: 1px solid #c4c6cc;
-              border-left: 1px solid #c4c6cc;
+              border-right: 1px solid @bk-light-gray-color;
+              border-left: 1px solid @bk-light-gray-color;
               border-top-right-radius: 2px;
               border-bottom-right-radius: 2px;
 
@@ -159,9 +159,9 @@
         display: flex;
         height: 50px;
         padding: 0 24px;
-        background: #fafbfd;
-        border: 1px solid #dcdee5;
-        border-radius: 0px 0px 2px 2px;
+        background: @bk-whitesmoke-color;
+        border: 1px solid @bk-border-color;
+        border-radius: 0 0 @bk-radius-container @bk-radius-container;
         justify-content: flex-end;
         align-items: center;
       }

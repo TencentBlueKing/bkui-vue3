@@ -34,7 +34,7 @@
   .icon-circle-4-1 {
     width: 12px;
     height: 12px;
-    border: 2px solid #fff;
+    border: 2px solid @bk-white-color;
     border-right: 0;
     border-bottom: 0;
     border-left: 0;
@@ -68,11 +68,11 @@
     &.is-disabled {
       cursor: not-allowed;
       .@{bk-prefix}-step-indicator {
-        color: #dcdee5;
-        border-color: #dcdee5;
+        color: @bk-border-color;
+        border-color: @bk-border-color;
       }
       .@{bk-prefix}-step-title {
-        color: #dcdee5;
+        color: @bk-border-color;
 
 
       }
@@ -89,11 +89,11 @@
       padding: 0;
       margin-right: 8px;
       line-height: 24px;
-      color: #979ba5;
+      color: @bk-gray-color;
       text-align: center;
       vertical-align: top;
-      background-color: #fff;
-      border: 1px solid #979ba5;
+      background-color: @bk-white-color;
+      border: 1px solid @bk-gray-color;
       border-radius: 50%;
 
       // .@{bk-prefix}-steps-icon {
@@ -117,7 +117,7 @@
       padding-right: 16px;
       font-size: 14px;
       line-height: 24px;
-      color: #63656e;
+      color: @bk-text-color-secondary;
       word-break: break-all;
       .after-line();
     }
@@ -125,7 +125,7 @@
     .@{bk-prefix}-step-description {
       max-width: 140px;
       font-size: 12px;
-      color: #979ba5;
+      color: @bk-gray-color;
       white-space: normal;
 
     }
@@ -161,7 +161,7 @@
         color: @bk-default-color;
       }
       .@{bk-prefix}-step-description {
-        color: #979ba5;
+        color: @bk-gray-color;
       }
 
       .@{bk-prefix}-steps-icon {
@@ -256,7 +256,7 @@
         .@{bk-prefix}-step-number,
         .@{bk-prefix}-step-icon,
         .@{bk-prefix}-step-text {
-          color: #fff;
+          color: @bk-white-color;
           background-color: @@color;
           border-color: @@color;
         }

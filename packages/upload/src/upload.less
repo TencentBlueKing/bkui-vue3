@@ -12,7 +12,7 @@
   display: flex;
   width: 100%;
   height: 100%;
-  color: #fff;
+  color: @bk-white-color;
   background: rgba(0, 0, 0, .45);
   opacity: 0;
   transition: opacity .35s;
@@ -194,7 +194,7 @@
 
   &--fail {
     background: rgba(254, 221, 220, .40);
-    border-color: #ff5656;
+    border-color: @bk-color-base-danger-3;
   }
 
   &--disabled {
@@ -204,7 +204,7 @@
       &--draggable,
       &--picture {
         cursor: not-allowed;
-        background-color: #fff;
+        background-color: @bk-white-color;
         border-color: @bk-disabled-color;
       }
     }
@@ -237,7 +237,7 @@
     &.@{bk-prefix}-upload-trigger--fail {
       &.@{bk-prefix}-upload-trigger--has-file {
         &:hover {
-          border-color: #ff5656;
+          border-color: @bk-color-base-danger-3;
         }
       }
     }
@@ -258,7 +258,7 @@
     max-height: 60px;
     padding: 10px;
     margin: 8px 0;
-    background: #fff;
+    background: @bk-white-color;
     border: 1px solid @bk-light-gray-color;
     border-radius: @bk-radius-container;
     transition: all .125s cubic-bezier(.55, 0, .1, 1);
@@ -400,10 +400,10 @@
 
   &__item--fail {
     background: rgba(254, 221, 220, .40);
-    border-color: #ff5656;
+    border-color: @bk-color-base-danger-3;
     .@{bk-prefix}-upload-list {
       &__item-message {
-        color: #ff5656;
+        color: @bk-color-base-danger-3;
       }
 
       &__item-actions {
@@ -412,7 +412,7 @@
     }
 
     &:hover {
-      border-color: #ff5656;
+      border-color: @bk-color-base-danger-3;
     }
   }
 

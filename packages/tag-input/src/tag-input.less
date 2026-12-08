@@ -53,8 +53,8 @@
         border-radius: @bk-radius-tag;
 
         &.tag-item {
-          background: #f0f1f5;
-          border-color: #f0f1f5;
+          background: @bk-color-base-neutral-7;
+          border-color: @bk-color-base-neutral-7;
         }
       }
 
@@ -96,11 +96,11 @@
         padding: 0 5px;
         line-height: 20px;
         color: @bk-default-color;
-        background-color: #f0f1f5;
+        background-color: @bk-color-base-neutral-7;
         border-radius: @bk-radius-tag;
 
         &:hover {
-          background-color: #dcdee5;;
+          background-color: @bk-border-color;;
         }
       }
 
@@ -178,8 +178,8 @@
       overflow-y: auto;
       list-style: none;
       background-color: @bk-white-color;
-      border: 1px solid #dcdee5;
-      border-radius: 2px;
+      border: 1px solid @bk-border-color;
+      border-radius: @bk-radius-container;
 
       &::-webkit-scrollbar {
         width: 6px;
@@ -188,7 +188,7 @@
 
       &::-webkit-scrollbar-thumb {
         min-height: 24px;
-        background-color: #dcdee5;
+        background-color: @bk-border-color;
         border-radius: 3px;
       }
     }
@@ -200,7 +200,7 @@
         padding-left: 11px;
         font-size: 12px;
         line-height: 32px;
-        color: #979ba5;
+        color: @bk-gray-color;
       }
     }
 

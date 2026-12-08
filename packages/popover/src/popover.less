@@ -11,7 +11,7 @@
     padding: 12px;
 
     font-size: 12px;
-    color: #fff;
+    color: @bk-white-color;
     background: #26323d;
     border-radius: @bk-radius-container;
     box-sizing: border-box;
@@ -27,39 +27,39 @@
 
     &[data-theme^='light'] {
       color: #26323d;
-      background-color: #fff;
-      box-shadow: 0 0 6px 0 #dcdee5;
-      border: 1px solid #dcdee5;
+      background-color: @bk-white-color;
+      box-shadow: 0 0 6px 0 @bk-border-color;
+      border: 1px solid @bk-border-color;
 
       .@{bk-prefix}-pop2-arrow {
-        background-color: #fff;
+        background-color: @bk-white-color;
         &[data-arrow='top'] {
           border-right: 1px solid transparent;
           border-bottom: 1px solid transparent;
 
-          border-left: 1px solid #dcdee5;
-          border-top: 1px solid #dcdee5;
+          border-left: 1px solid @bk-border-color;
+          border-top: 1px solid @bk-border-color;
         }
         &[data-arrow='right'] {
           border-left: 1px solid transparent;
           border-bottom: 1px solid transparent;
 
-          border-right: 1px solid #dcdee5;
-          border-top: 1px solid #dcdee5;
+          border-right: 1px solid @bk-border-color;
+          border-top: 1px solid @bk-border-color;
         }
         &[data-arrow='left'] {
           border-right: 1px solid transparent;
           border-top: 1px solid transparent;
 
-          border-left: 1px solid #dcdee5;
-          border-bottom: 1px solid #dcdee5;
+          border-left: 1px solid @bk-border-color;
+          border-bottom: 1px solid @bk-border-color;
         }
         &[data-arrow='bottom'] {
           border-left: 1px solid transparent;
           border-top: 1px solid transparent;
 
-          border-right: 1px solid #dcdee5;
-          border-bottom: 1px solid #dcdee5;
+          border-right: 1px solid @bk-border-color;
+          border-bottom: 1px solid @bk-border-color;
         }
       }
 

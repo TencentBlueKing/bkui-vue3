@@ -31,15 +31,15 @@
   display: block;
   font-size: 12px;
   line-height: 30px;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   cursor: pointer;
-  background: #fff;
-  border: 1px solid #c4c6cc;
+  background: @bk-white-color;
+  border: 1px solid @bk-light-gray-color;
   border-radius: @bk-radius-control;
   outline: none;
 
   &.is-hover:not(.is-disabled) {
-    border: 1px solid #979ba5;
+    border: 1px solid @bk-gray-color;
   }
 
   &.is-disabled {
@@ -80,7 +80,7 @@
 
   &.is-focus {
     z-index: 1;
-    border: 1px solid #3a84ff;
+    border: 1px solid @bk-primary-color;
 
     .@{bk-prefix}-cascader-name {
       .cascader-selected-text {
@@ -128,7 +128,7 @@
     align-items: center;
     height: 100%;
     font-size: 20px;
-    color: #979ba5;
+    color: @bk-gray-color;
     transition: transform .3s cubic-bezier(.4,0,.2,1);
     transform: rotate(180deg);
   }
@@ -136,10 +136,10 @@
   .@{bk-prefix}-icon-clear-icon {
     right: 4px;
     font-size: 14px;
-    color: #c4c6cc;
+    color: @bk-light-gray-color;
 
     &:hover {
-      color: #979ba5;
+      color: @bk-gray-color;
     }
   }
   .@{bk-prefix}-popover-reference {
@@ -204,11 +204,11 @@
         overflow: hidden;
         line-height: 22px;
         cursor: pointer;
-        background-color: #f0f1f5;
+        background-color: @bk-color-base-neutral-7;
         border-radius: @bk-radius-tag;
 
         &:hover {
-          background: #dcdee5;
+          background: @bk-border-color;
         }
 
         .tag-item-name {
@@ -261,7 +261,7 @@
           background: @bk-cascader-color-panel-active;
 
           &:hover {
-            background-color: #cddffe;
+            background-color: @bk-cascader-color-panel-active-hover;
           }
         }
   
@@ -318,14 +318,14 @@
       align-items: center;
       justify-content: center;
       height: 100%;
-      color: #63656e;
+      color: @bk-text-color-secondary;
     }
     .@{bk-prefix}-cascader-search-empty {
       display: flex;
       align-items: center;
       justify-content: center;
       height: 56px;
-      color: #63656e
+      color: @bk-text-color-secondary
     }
   }
 }

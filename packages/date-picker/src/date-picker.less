@@ -148,16 +148,16 @@
 .@{bk-prefix}-date-picker-footer-wrapper {
   clear: both;
   font-size: 14px;
-  color: #979ba5;
-  background-color: #fafbfd;
-  border-top: 1px solid #dcdee5;
+  color: @bk-gray-color;
+  background-color: @bk-whitesmoke-color;
+  border-top: 1px solid @bk-border-color;
 }
 
 .@{bk-prefix}-date-picker-top-wrapper {
   margin-top: -5px;
   clear: both;
   font-size: 14px;
-  color: #979ba5;
+  color: @bk-gray-color;
 }
 
 .@{bk-prefix}-picker-panel-body-wrapper {
@@ -175,9 +175,9 @@
   padding: 12px 0;
   overflow: auto;
   font-size: 14px;
-  color: #3a84ff;
-  background-color: #fafbfd;
-  border-left: 1px solid #dcdee5;
+  color: @bk-primary-color;
+  background-color: @bk-whitesmoke-color;
+  border-left: 1px solid @bk-border-color;
 
   .@{bk-prefix}-picker-panel-shortcut {
     /* &:nth-of-type(1) {
@@ -193,7 +193,7 @@
     cursor: pointer;
 
     &:hover {
-      background-color: #e1ecff;
+      background-color: @bk-color-base-brand-6;
     }
   }
 
@@ -205,17 +205,17 @@
       height: 32px;
       padding-left: 30px;
       line-height: 32px;
-      color: #63656e;
+      color: @bk-text-color-secondary;
       cursor: pointer;
 
       &:hover {
-        background-color: #f5f7fa;
+        background-color: @bk-color-base-neutral-8;
       }
     }
 
     .shortcuts-item-active {
-      color: #3a84ff;
-      background-color: #e1ecff;
+      color: @bk-primary-color;
+      background-color: @bk-color-base-brand-6;
     }
   }
 }
@@ -233,19 +233,19 @@
   font-size: 14px;
   line-height: 41px;
   text-align: right;
-  background-color: #fafbfd;
-  border-top: 1px solid #dcdee5;
+  background-color: @bk-whitesmoke-color;
+  border-top: 1px solid @bk-border-color;
 
   a {
-    color: #979ba5;
+    color: @bk-gray-color;
 
     &.confirm {
       margin-left: 10px;
-      color: #3a84ff;
+      color: @bk-primary-color;
     }
 
     &[disabled] {
-      color: #c4c6cc;
+      color: @bk-light-gray-color;
       cursor: not-allowed;
     }
   }
@@ -253,10 +253,10 @@
   .@{bk-prefix}-picker-confirm-time {
     height: 100%;
     margin-right: auto;
-    color: #979ba5;
+    color: @bk-gray-color;
 
     &.is-disabled {
-      color: #c4c6cc;
+      color: @bk-light-gray-color;
     }
   }
 
@@ -270,15 +270,15 @@
   font-size: 14px;
   font-weight: 700;
   line-height: 46px;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   text-align: center;
-  border-bottom: 1px solid #dcdee5;
+  border-bottom: 1px solid @bk-border-color;
 
   .@{bk-prefix}-date-picker-header-label {
     cursor: pointer;
 
     &:hover {
-      color: #3a84ff;
+      color: @bk-primary-color;
     }
   }
 
@@ -288,7 +288,7 @@
     cursor: pointer;
 
     &.disabled {
-      color: #c4c6cc;
+      color: @bk-light-gray-color;
       cursor: not-allowed;
     }
   }
@@ -298,7 +298,7 @@
 .@{bk-prefix}-date-picker-cells {
   margin: 9px;
   font-size: 12px;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   white-space: normal;
 
   span {
@@ -328,7 +328,7 @@
       height: 26px;
       margin: 3px;
       line-height: 26px;
-      color: #63656e;
+      color: @bk-text-color-secondary;
       text-align: center;
       cursor: default;
     }
@@ -337,23 +337,23 @@
 
 .@{bk-prefix}-date-picker-cells-cell:hover em {
   /* background-color: #e1ecff; */
-  background-color: #f0f1f5;
-  border-radius: 4px;
+  background-color: @bk-color-base-neutral-7;
+  border-radius: @bk-radius-expanded;
 }
 
 .@{bk-prefix}-date-picker-cells-cell.@{bk-prefix}-date-picker-cells-cell-range:hover em {
-  background-color: #cddffe;
+  background-color: @bk-color-base-brand-5;
   border-radius: 0;
 }
 
 .@{bk-prefix}-date-picker-cells-focused em {
-  color: #3a84ff;
-  box-shadow: 0 0 0 1px #a3c5fd inset;
+  color: @bk-primary-color;
+  box-shadow: 0 0 0 1px @bk-color-base-brand-4 inset;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-prev-month em,
 .@{bk-prefix}-date-picker-cells-cell-next-month em {
-  color: #c4c6cc;
+  color: @bk-light-gray-color;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-prev-month:hover em,
@@ -365,7 +365,7 @@ span.@{bk-prefix}-date-picker-cells-cell-week-label,
 span.@{bk-prefix}-date-picker-cells-cell-week-label:hover,
 span.@{bk-prefix}-date-picker-cells-cell-disabled,
 span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
-  color: #c4c6cc;
+  color: @bk-light-gray-color;
   cursor: not-allowed;
 }
 
@@ -380,15 +380,15 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover em {
 
 span.@{bk-prefix}-date-picker-cells-cell-disabled,
 span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
-  background-color: #f0f1f5;
-  border-radius: 4px;
+  background-color: @bk-color-base-neutral-7;
+  border-radius: @bk-radius-expanded;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-today em {
   position: relative;
-  color: #3a84ff;
-  border-radius: 4px;
-  box-shadow: 0 0 0 1px #a3c5fd inset;
+  color: @bk-primary-color;
+  border-radius: @bk-radius-expanded;
+  box-shadow: 0 0 0 1px @bk-color-base-brand-4 inset;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-range {
@@ -402,7 +402,7 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
     left: 0;
     display: block;
     content: '';
-    background: #e1ecff;
+    background: @bk-color-base-brand-6;
     border: 0;
     border-radius: 0;
   }
@@ -415,34 +415,34 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled:hover {
 
 .@{bk-prefix}-date-picker-cells-cell-selected em,
 .@{bk-prefix}-date-picker-cells-cell-selected:hover em {
-  color: #fff;
-  background-color: #3a84ff;
-  border-radius: 4px;
-  box-shadow: 0 0 0 1px #3a84ff inset;
+  color: @bk-white-color;
+  background-color: @bk-primary-color;
+  border-radius: @bk-radius-expanded;
+  box-shadow: 0 0 0 1px @bk-primary-color inset;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-start:not(.@{bk-prefix}-date-picker-cells-cell-end) em,
 .@{bk-prefix}-date-picker-cells-cell-start:not(.@{bk-prefix}-date-picker-cells-cell-end):hover em {
-  border-radius: 4px 0 0 4px;
+  border-radius: @bk-radius-expanded 0 0 @bk-radius-expanded;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-end:not(.@{bk-prefix}-date-picker-cells-cell-start) em,
 .@{bk-prefix}-date-picker-cells-cell-end:not(.@{bk-prefix}-date-picker-cells-cell-start):hover em {
-  border-radius: 0 4px 4px 0;
+  border-radius: 0 @bk-radius-expanded @bk-radius-expanded 0;
 }
 
 span.@{bk-prefix}-date-picker-cells-cell-disabled.@{bk-prefix}-date-picker-cells-cell-selected em {
   color: #f7f7f7;
-  background: #c4c6cc;
+  background: @bk-light-gray-color;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-today.@{bk-prefix}-date-picker-cells-cell-selected em:after {
-  background: #fff;
+  background: @bk-white-color;
 }
 
 .@{bk-prefix}-date-picker-cells-cell-today.@{bk-prefix}-date-picker-cells-cell-selected em,
 .@{bk-prefix}-date-picker-cells-cell-today.@{bk-prefix}-date-picker-cells-cell-selected em:hover {
-  box-shadow: 0 0 0 1px #3a84ff inset;
+  box-shadow: 0 0 0 1px @bk-primary-color inset;
 }
 
 .@{bk-prefix}-date-picker-cells-year,
@@ -455,7 +455,7 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled.@{bk-prefix}-date-picker-cells
     margin: 10px 12px;
     line-height: 32px;
     text-align: center;
-    border-radius: 3px;
+    border-radius: @bk-radius-expanded;
 
     em {
       width: 36px;
@@ -471,7 +471,7 @@ span.@{bk-prefix}-date-picker-cells-cell-disabled.@{bk-prefix}-date-picker-cells
   width: 20px;
   height: 46px;
   line-height: 44px;
-  color: #979ba5;
+  color: @bk-gray-color;
   text-align: center;
   cursor: pointer;
   transition: color .2s ease-in-out;

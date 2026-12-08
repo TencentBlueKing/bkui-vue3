@@ -11,7 +11,7 @@
   align-items: center;
   font-size: 14px;
   letter-spacing: normal;
-  color: #63656e;
+  color: @bk-text-color-secondary;
   cursor: pointer;
   user-select: none;
 
@@ -22,7 +22,7 @@
   &.is-checked {
     &.is-outline {
       .@{bk-prefix}-checkbox-input {
-        background: #fff;
+        background: @bk-white-color;
 
         &::after {
           border: 2px solid @bk-primary-color;
@@ -50,7 +50,7 @@
         left: 50%;
         width: 4px;
         height: 8px;
-        border: 2px solid #fff;
+        border: 2px solid @bk-white-color;
         border-top: 0;
         border-left: 0;
         content: '';
@@ -79,7 +79,7 @@
         left: 50%;
         width: 8px;
         height: 2px;
-        background: #fff;
+        background: @bk-white-color;
         border: none;
         border-radius: 2px;
         content: '';
@@ -89,11 +89,11 @@
   }
 
   &.is-disabled {
-    color: #c4c6cc;
+    color: @bk-light-gray-color;
     cursor: not-allowed;
 
     .@{bk-prefix}-checkbox-input {
-      background: #fafbfd;
+      background: @bk-whitesmoke-color;
       border-color: @bk-disabled-color;
 
       &::after {
@@ -134,7 +134,7 @@
   width: 16px;
   height: 16px;
   vertical-align: middle;
-  border: 1px solid #979ba5;
+  border: 1px solid @bk-gray-color;
   border-radius: @bk-radius-checkbox;
 
   &.small {
@@ -161,6 +161,6 @@
 .@{bk-prefix}-checkbox-checking {
   position: absolute;
   font-size: 16px;
-  color: #3a84ff;
+  color: @bk-primary-color;
   animation: loading 1s linear infinite;
 }

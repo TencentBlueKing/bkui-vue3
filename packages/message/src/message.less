@@ -133,34 +133,34 @@
 
           &:not(.fix) {
             span {
-              color: #3a84ff;
+              color: @bk-primary-color;
             }
           }
 
           &.fix {
             &.fixed {
               span {
-                color: #3a84ff;
+                color: @bk-primary-color;
               }
             }
 
             span {
-              color: #979ba5;
+              color: @bk-gray-color;
             }
 
             &:hover {
               span {
-                color: #3a84ff;
+                color: @bk-primary-color;
               }
             }
           }
 
           &.close {
             span {
-              color: #c4c6cc;
+              color: @bk-light-gray-color;
 
               &:hover {
-                color: #979ba5;
+                color: @bk-gray-color;
               }
             }
           }
@@ -176,8 +176,8 @@
         max-height: 480px;
         padding: 14px 32px;
         overflow: auto;
-        background: #fff;
-        border-radius: 2px;
+        background: @bk-white-color;
+        border-radius: @bk-radius-container;
         display: flex;
         flex-direction: column;
 
@@ -185,7 +185,7 @@
           display: inline-flex;
           font-size: 14px;
           line-height: 34px;
-          color: #313238;
+          color: @bk-text-color-strong;
 
           label {
             display: inline-block;
@@ -193,7 +193,7 @@
             min-width: 94px;
             margin-right: 8px;
             overflow: hidden;
-            color: #63656e;
+            color: @bk-text-color-secondary;
             text-align: right;
             text-overflow: ellipsis;
             white-space: nowrap;
@@ -209,7 +209,7 @@
             &:hover {
               background: rgba(186, 188, 192, 0.2);
               cursor: pointer;
-              border-radius: 2px;
+              border-radius: @bk-radius-tag;
             }
           }
         }
@@ -230,13 +230,13 @@
         border-radius: 0 2px 0 6px;
         cursor: pointer;
         justify-content: center;
-        background: #F5F7FA;
+        background: @bk-color-base-neutral-8;
         color: #9FA3AE;
 
         &:hover {
-          background: #F0F5FF;
+          background: @bk-message-color-primary-bg;
           span {
-            color: #3a84ff;
+            color: @bk-primary-color;
           }
         }
       }
@@ -251,9 +251,9 @@
           padding: 6px 8px;
           font-size: 12px;
           line-height: 20px;
-          color: #63656e;
-          background: #fff;
-          border: 1px solid #dcdee5;
+          color: @bk-text-color-secondary;
+          background: @bk-white-color;
+          border: 1px solid @bk-border-color;
           box-shadow: 0 2px 6px 0 #0000001a;
           align-items: center;
 
@@ -267,8 +267,8 @@
             left: 50%;
             width: 8px;
             height: 8px;
-            background: #fff;
-            border-color: #dcdee5;
+            background: @bk-white-color;
+            border-color: @bk-border-color;
             border-style: solid;
             border-width: 0px 1px 1px 0px;
             content: '';
@@ -289,7 +289,7 @@
         &.error {
           .inner {
             span {
-              color: #ea3636;
+              color: @bk-danger-color;
             }
           }
         }
