@@ -144,6 +144,7 @@ export const webpackBuildScript = async (entryList: ITaskItem[], taskOption: ILi
     externals: [
       '@popperjs/core',
       'date-fns',
+      'dompurify',
       'js-calendar',
       /^lodash\/.*/,
       'vue',
