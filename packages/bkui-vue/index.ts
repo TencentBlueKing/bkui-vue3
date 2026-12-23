@@ -33,5 +33,6 @@ export * from './hooks';
 export { default } from './preset';
 export * from '@bkui-vue/config-provider';
 export * from '@bkui-vue/directives';
+export { BkImagePreview as ImagePreview, BkImagePreviewGroup as ImagePreviewGroup } from '@bkui-vue/image';
 export const version = process.env.VERSION;
 window.__bkui_vue_version__ = version;
