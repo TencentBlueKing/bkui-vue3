@@ -55,11 +55,11 @@ export const enum EVENTS {
 export type SwitcherType = ExtractPropTypes<typeof switcherType>;
 
 function EventFunction(value: SwitcherType['modelValue']) {
-  return value;
+  return typeof value === 'boolean' || typeof value === 'string' || typeof value === 'number';
 }
 
 function ChangeFunction(value: boolean) {
-  return !!value;
+  return typeof value === 'boolean';
 }
 
 const switcherEmitEventsType = {
@@ -136,19 +136,20 @@ export default defineComponent({
         emit(EVENTS.CHANGE, lastChecked);
       };
 
-      let goodJob: any = true;
+      let goodJob: unknown = true;
 
       if (typeof props.beforeChange === 'function') {
         goodJob = props.beforeChange(lastValue);
-        if (typeof goodJob.then === 'function') {
+        if (typeof (goodJob as Promise<unknown>)?.then === 'function') {
           isLoading.value = true;
-          return goodJob
+          void (goodJob as Promise<unknown>)
             .then(() => {
               trigger();
             })
             .finally(() => {
               isLoading.value = false;
             });
+          return;
         }
       }
       if (goodJob) {
